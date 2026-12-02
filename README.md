@@ -13,17 +13,28 @@ to Instagram at the times in `schedule.json`. No paid service, no computer left 
 3. Statuses: `scheduled` (will post), `posted`, `failed` (3 failed tries), `missed`
    (more than 6 hours late), `check` or `paused` (left alone).
 
-## One-time setup (about 10 minutes)
+## One-time setup (about 15 minutes)
 1. **Instagram account** must be a Professional (Creator or Business) account.
-2. **Meta developer app**: go to https://developers.facebook.com/apps, click *Create app*,
-   choose the use case *Manage messaging & content on Instagram*, and finish creating it.
-3. **Add yourself as a tester**: in the app, open *App roles > Roles*, add your Instagram
-   username as an *Instagram Tester*, then accept the invite in Instagram
-   (*Settings > Apps and websites > Tester invites*).
-4. **Get the token**: in the app, open *Instagram > API setup with Instagram login*,
-   click *Add account*, log in, then *Generate token*. Copy the token and your Instagram
-   user ID shown there. Permissions needed: `instagram_business_basic` and
-   `instagram_business_content_publish`.
+2. **Register as a Meta developer** (one time). Log in to Facebook in your browser first:
+   the Meta developer pages show *Page Not Found* / *content isn't available* when you are
+   logged out or not registered yet. Then open https://developers.facebook.com/async/registration
+   (or https://developers.facebook.com and click *Get Started*), accept the terms, confirm the
+   code Meta sends to your phone and email, and pick an occupation.
+   Docs: https://developers.facebook.com/documentation/development/register
+3. **Create the app**: open https://developers.facebook.com/apps/creation/ (or *My Apps > Create App*).
+   Enter an app name and your email. For the use case pick *Manage messaging & content on Instagram*;
+   if that is not listed, pick *Other*, then app type *Business*. For the business portfolio question
+   choose *I don't want to connect a business portfolio yet*. Click through to *Go to dashboard*,
+   find the *Instagram* product and click *Set up* (skip this if it is already added).
+   Docs: https://developers.facebook.com/documentation/development/create-an-app/other-app-types/instagram-apis
+4. **Get the token**: in the app's left menu open *Instagram > API setup with Instagram login*.
+   Under *Generate access tokens* click *Add account* and log in to the Instagram account
+   (it must be a public Professional account). If Meta asks for a tester, add your Instagram
+   username under *App roles > Roles > Instagram Tester* and accept the invite in Instagram
+   (*Settings > Apps and websites > Tester invites*). Then click *Generate token*, copy the token
+   and the Instagram user ID (the number shown next to the account). Permissions needed:
+   `instagram_business_basic` and `instagram_business_content_publish`. App Review is not needed
+   to post to your own account, because you have a role on the app.
 5. **Add repo secrets** (*Settings > Secrets and variables > Actions > New repository secret*):
    - `IG_ACCESS_TOKEN`: the token
    - `IG_USER_ID`: the Instagram user ID
