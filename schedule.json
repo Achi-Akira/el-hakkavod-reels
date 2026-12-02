@@ -1,0 +1,13 @@
+{
+  "timezone_note": "Times are ISO 8601 with offset. Central time is -06:00 in winter.",
+  "posts": [
+    {"id": "2a-clip3", "at": "2026-12-01T19:00:00-06:00", "file": "v/RYM_Part2A_clip3_he_already_chose_you.mp4", "caption": "If you chose Him, He already chose you. #renewyourmind #chosenbygod", "status": "check"},
+    {"id": "2a-clip1", "at": "2026-12-02T12:00:00-06:00", "file": "v/RYM_Part2A_clip1_identity_in_christ.mp4", "caption": "Renewing your mind starts with knowing who you are in Christ. #renewyourmind #faithjourney", "status": "scheduled"},
+    {"id": "2a-clip2", "at": "2026-12-02T19:00:00-06:00", "file": "v/RYM_Part2A_clip2_read_what_he_calls_you.mp4", "caption": "He calls you Hephzibah. Have you read what He says about you? #renewyourmind #biblestudy", "status": "scheduled"},
+    {"id": "part2", "at": "2026-12-03T09:00:00-06:00", "file": "v/RYM_Part2_edit.mp4", "caption": "Part 2: for those ready to advance the Kingdom. Watch Part 2A first. #renewyourmind #kingdomofgod", "status": "scheduled"},
+    {"id": "2-clip1", "at": "2026-12-04T12:00:00-06:00", "file": "v/RYM_Part2_clip1_want_god_here.mp4", "caption": "Want God in your life? Start here. #renewyourmind #seekgod", "status": "scheduled"},
+    {"id": "2-clip2", "at": "2026-12-04T19:00:00-06:00", "file": "v/RYM_Part2_clip2_money_bag_v6.mp4", "caption": "You don't need it all figured out to go. #renewyourmind #faithoverfear", "status": "scheduled"},
+    {"id": "2-clip3", "at": "2026-12-05T11:00:00-06:00", "file": "v/RYM_Part2_clip3_not_together.mp4", "caption": "If you had it all figured out, why would you need to trust God? #renewyourmind #trustgod", "status": "scheduled"},
+    {"id": "2-clip4", "at": "2026-12-06T20:00:00-06:00", "file": "v/RYM_Part2_clip4_shake_the_dust.mp4", "caption": "Not everyone will receive you. Shake it off and keep going. #renewyourmind #newcreation", "status": "scheduled"}
+  ]
+}
