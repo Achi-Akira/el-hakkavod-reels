@@ -30,8 +30,9 @@ def call(method, path, **params):
 
 def publish(post):
     video_url = f"{BASE}/{post['file']}"
+    extra = {"cover_url": f"{BASE}/{post['cover']}"} if post.get("cover") else {}
     c = call("POST", f"{USER}/media", media_type="REELS", video_url=video_url,
-             caption=post["caption"], share_to_feed="true")
+             caption=post["caption"], share_to_feed="true", **extra)
     cid = c["id"]
     for _ in range(60):  # wait up to ~10 minutes for Instagram to process the video
         s = call("GET", cid, fields="status_code,status")

@@ -62,6 +62,54 @@
       "file": "v/RYM_Part2_clip4_shake_the_dust.mp4",
       "caption": "Not everyone will receive you. Shake it off and keep going. #renewyourmind #newcreation",
       "status": "scheduled"
+    },
+    {
+      "id": "part3",
+      "at": "2026-12-05T19:00:00-06:00",
+      "file": "v/RYM_Part3_edit.mp4",
+      "cover": "covers/part3.jpg",
+      "caption": "Day 3: you can prosper even in a time of turmoil, if you're really with Christ. Go read Isaiah 44. #renewyourmind #isaiah44",
+      "status": "scheduled"
+    },
+    {
+      "id": "3-clip1",
+      "at": "2026-12-08T12:00:00-06:00",
+      "file": "v/RYM_Part3_clip1_wickedness_slows_the_kingdom.mp4",
+      "cover": "covers/3-clip1.jpg",
+      "caption": "Lying, bickering, murmuring. It's slowing the Kingdom down. #renewyourmind #holiness",
+      "status": "scheduled"
+    },
+    {
+      "id": "3-clip2",
+      "at": "2026-12-09T12:00:00-06:00",
+      "file": "v/RYM_Part3_clip2_prosper_in_turmoil.mp4",
+      "cover": "covers/3-clip2.jpg",
+      "caption": "Not because He makes me prosper, but because of who He is. #renewyourmind #godisprovider",
+      "status": "scheduled"
+    },
+    {
+      "id": "3-clip3",
+      "at": "2026-12-10T12:00:00-06:00",
+      "file": "v/RYM_Part3_clip3_others_are_flourishing.mp4",
+      "cover": "covers/3-clip3.jpg",
+      "caption": "Watching everyone else flourish while you're not? Stay with your Father. #renewyourmind #faithjourney",
+      "status": "scheduled"
+    },
+    {
+      "id": "3-clip4",
+      "at": "2026-12-11T12:00:00-06:00",
+      "file": "v/RYM_Part3_clip4_persecuted_but_provided_for.mp4",
+      "cover": "covers/3-clip4.jpg",
+      "caption": "They can control a lot. They can't control everything. #renewyourmind #trustgod",
+      "status": "scheduled"
+    },
+    {
+      "id": "3-clip5",
+      "at": "2026-12-13T12:00:00-06:00",
+      "file": "v/RYM_Part3_clip5_it_wont_come_near_you.mp4",
+      "cover": "covers/3-clip5.jpg",
+      "caption": "Darkness is coming, but it will not come near your dwelling. #renewyourmind #psalm91",
+      "status": "scheduled"
     }
   ]
 }
