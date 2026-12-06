@@ -54,14 +54,16 @@
       "at": "2026-12-06T12:00:00-06:00",
       "file": "v/RYM_Part2_clip3_not_together.mp4",
       "caption": "If you had it all figured out, why would you need to trust God? #renewyourmind #trustgod",
-      "status": "scheduled"
+      "status": "scheduled",
+      "cover": "covers/2-clip3.jpg"
     },
     {
       "id": "2-clip4",
       "at": "2026-12-07T12:00:00-06:00",
       "file": "v/RYM_Part2_clip4_shake_the_dust.mp4",
       "caption": "Not everyone will receive you. Shake it off and keep going. #renewyourmind #newcreation",
-      "status": "scheduled"
+      "status": "scheduled",
+      "cover": "covers/2-clip4.jpg"
     },
     {
       "id": "part3",
