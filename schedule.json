@@ -122,6 +122,24 @@
       "cover": "covers/part4.jpg",
       "caption": "Day 4: renew your mind and get your life together. My book It Is Written is FREE. Grab the free PDF, link in bio. This book is not for profit. The paperback is only there if you'd rather hold a copy in your hands. #renewyourmind #scripture",
       "status": "scheduled"
+    },
+    {
+      "id": "part4-trialA",
+      "at": "2026-12-10T09:00:00-06:00",
+      "file": "v/RYM_Part4_trialA.mp4",
+      "cover": "covers/part4.jpg",
+      "caption": "Day 4: renew your mind and get your life together. My book It Is Written is FREE. Grab the free PDF, link in bio. This book is not for profit. The paperback is only there if you'd rather hold a copy in your hands. #renewyourmind #scripture",
+      "trial": "MANUAL",
+      "status": "scheduled"
+    },
+    {
+      "id": "part4-trialB",
+      "at": "2026-12-10T15:00:00-06:00",
+      "file": "v/RYM_Part4_trialB.mp4",
+      "cover": "covers/part4.jpg",
+      "caption": "Day 4: renew your mind and get your life together. My book It Is Written is FREE. Grab the free PDF, link in bio. This book is not for profit. The paperback is only there if you'd rather hold a copy in your hands. #renewyourmind #scripture",
+      "trial": "MANUAL",
+      "status": "scheduled"
     }
   ]
 }
