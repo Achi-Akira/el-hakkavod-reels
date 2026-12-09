@@ -79,8 +79,8 @@
       "file": "v/RYM_Part3_clip1_wickedness_slows_the_kingdom.mp4",
       "cover": "covers/3-clip1.jpg",
       "caption": "Lying, bickering, murmuring. It's slowing the Kingdom down. #renewyourmind #holiness",
-      "status": "check",
-      "note": "Windsor call timed out 2026-12-08 12:01 CT; confirm on profile, do not repost blindly"
+      "status": "posted",
+      "media_id": "18031479458696824"
     },
     {
       "id": "3-clip2",
@@ -144,6 +144,38 @@
       "status": "posted",
       "media_id": "18174578962484269",
       "note": "posted early 12/9 ~1:15 PM CT on user request"
+    },
+    {
+      "id": "part1-trialB",
+      "at": "2026-12-09T13:40:00-06:00",
+      "file": "v/RYM_Part1_trialB.mp4",
+      "trial": "MANUAL",
+      "status": "posted",
+      "media_id": "18148886884591330"
+    },
+    {
+      "id": "part2a-trialB",
+      "at": "2026-12-09T13:40:00-06:00",
+      "file": "v/RYM_Part2A_trialB.mp4",
+      "trial": "MANUAL",
+      "status": "posted",
+      "media_id": "18125542465945782"
+    },
+    {
+      "id": "part2-trialB",
+      "at": "2026-12-09T13:40:00-06:00",
+      "file": "v/RYM_Part2_trialB.mp4",
+      "trial": "MANUAL",
+      "status": "posted",
+      "media_id": "18111456980341754"
+    },
+    {
+      "id": "part3-trialB",
+      "at": "2026-12-09T13:40:00-06:00",
+      "file": "v/RYM_Part3_trialB.mp4",
+      "trial": "MANUAL",
+      "status": "check",
+      "note": "Windsor timed out 12/9 1:41 PM CT; not in media list 3 min later; do not repost blindly"
     }
   ]
 }
