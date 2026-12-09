@@ -176,6 +176,66 @@
       "trial": "MANUAL",
       "status": "check",
       "note": "Windsor timed out 12/9 1:41 PM CT; not in media list 3 min later; do not repost blindly"
+    },
+    {
+      "id": "part5",
+      "at": "2026-12-10T19:00:00-06:00",
+      "file": "v/RYM_Part5_edit.mp4",
+      "cover": "covers/part5.jpg",
+      "caption": "Day 5: most people won't notice their time with God slipping away. Don't be most people. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #prayer",
+      "status": "scheduled"
+    },
+    {
+      "id": "part6",
+      "at": "2026-12-11T19:00:00-06:00",
+      "file": "v/RYM_Part6_edit.mp4",
+      "cover": "covers/part6.jpg",
+      "caption": "Day 6: they took your time and you didn't even notice. You only have power when you're connected to the Source. Plug in. #renewyourmind #john15",
+      "status": "scheduled"
+    },
+    {
+      "id": "bonus-book",
+      "at": "2026-12-12T12:00:00-06:00",
+      "file": "v/RYM_bonus_book_promo.mp4",
+      "cover": "covers/bonus-book.jpg",
+      "caption": "Over a thousand scriptures to speak over your life. It Is Written is a free PDF, link in bio. This book is not for profit, so grab the free copy. #renewyourmind #scripture",
+      "status": "scheduled"
+    },
+    {
+      "id": "part5-trialA",
+      "at": "2026-12-11T09:00:00-06:00",
+      "file": "v/RYM_Part5_trialA.mp4",
+      "cover": "covers/part5.jpg",
+      "caption": "Day 5: most people won't notice their time with God slipping away. Don't be most people. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #prayer",
+      "status": "scheduled",
+      "trial": "MANUAL"
+    },
+    {
+      "id": "part5-trialB",
+      "at": "2026-12-11T15:00:00-06:00",
+      "file": "v/RYM_Part5_trialB.mp4",
+      "cover": "covers/part5.jpg",
+      "caption": "Day 5: most people won't notice their time with God slipping away. Don't be most people. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #prayer",
+      "status": "scheduled",
+      "trial": "MANUAL"
+    },
+    {
+      "id": "part6-trialA",
+      "at": "2026-12-12T09:00:00-06:00",
+      "file": "v/RYM_Part6_trialA.mp4",
+      "cover": "covers/part6.jpg",
+      "caption": "Day 6: they took your time and you didn't even notice. You only have power when you're connected to the Source. Plug in. #renewyourmind #john15",
+      "status": "scheduled",
+      "trial": "MANUAL"
+    },
+    {
+      "id": "part6-trialB",
+      "at": "2026-12-12T15:00:00-06:00",
+      "file": "v/RYM_Part6_trialB.mp4",
+      "cover": "covers/part6.jpg",
+      "caption": "Day 6: they took your time and you didn't even notice. You only have power when you're connected to the Source. Plug in. #renewyourmind #john15",
+      "status": "scheduled",
+      "trial": "MANUAL"
     }
   ]
 }
