@@ -7,7 +7,7 @@ Anything else ("check", "paused", "failed") is left alone.
 """
 import datetime as dt, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
-API = "https://graph.instagram.com/v21.0"
+API = "https://graph.instagram.com/v27.0"
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
 USER = os.environ.get("IG_USER_ID", "")
 BASE = os.environ.get("PUBLIC_BASE_URL", "").rstrip("/")
