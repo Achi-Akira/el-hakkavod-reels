@@ -246,6 +246,90 @@
       "caption": "They took your time and you didn't even notice. You only have power when you're connected to the Source, so plug in. Send this to someone who needs it. Part 7 tomorrow, follow so you don't miss it. #renewyourmind #john15",
       "status": "scheduled",
       "trial": "MANUAL"
+    },
+    {
+      "id": "part7",
+      "at": "2026-12-12T19:00:00-06:00",
+      "file": "v/RYM_Part7_edit.mp4",
+      "cover": "covers/part7.jpg",
+      "caption": "You need to repent for what you know you did, and for what came down through your bloodline. Type AMEN if this is you. Part 8 tomorrow, follow so you don't miss it. #renewyourmind #repentance",
+      "status": "scheduled"
+    },
+    {
+      "id": "part7-trialA",
+      "at": "2026-12-13T09:00:00-06:00",
+      "file": "v/RYM_Part7_trialA.mp4",
+      "cover": "covers/part7.jpg",
+      "caption": "You need to repent for what you know you did, and for what came down through your bloodline. Type AMEN if this is you. Part 8 tomorrow, follow so you don't miss it. #renewyourmind #repentance",
+      "status": "scheduled",
+      "trial": "MANUAL"
+    },
+    {
+      "id": "part7-trialB",
+      "at": "2026-12-13T15:00:00-06:00",
+      "file": "v/RYM_Part7_trialB.mp4",
+      "cover": "covers/part7.jpg",
+      "caption": "You need to repent for what you know you did, and for what came down through your bloodline. Type AMEN if this is you. Part 8 tomorrow, follow so you don't miss it. #renewyourmind #repentance",
+      "status": "scheduled",
+      "trial": "MANUAL"
+    },
+    {
+      "id": "part8",
+      "at": "2026-12-13T19:00:00-06:00",
+      "file": "v/RYM_Part8_edit.mp4",
+      "cover": "covers/part8.jpg",
+      "caption": "After you repent, you replant. Uproot the bad fruit and grow the fruit of the Spirit. Send this to someone who needs it. Part 9 tomorrow, follow so you don't miss it. #renewyourmind #fruitofthespirit",
+      "status": "scheduled"
+    },
+    {
+      "id": "part8-trialA",
+      "at": "2026-12-14T09:00:00-06:00",
+      "file": "v/RYM_Part8_trialA.mp4",
+      "cover": "covers/part8.jpg",
+      "caption": "After you repent, you replant. Uproot the bad fruit and grow the fruit of the Spirit. Send this to someone who needs it. Part 9 tomorrow, follow so you don't miss it. #renewyourmind #fruitofthespirit",
+      "status": "scheduled",
+      "trial": "MANUAL"
+    },
+    {
+      "id": "part8-trialB",
+      "at": "2026-12-14T15:00:00-06:00",
+      "file": "v/RYM_Part8_trialB.mp4",
+      "cover": "covers/part8.jpg",
+      "caption": "After you repent, you replant. Uproot the bad fruit and grow the fruit of the Spirit. Send this to someone who needs it. Part 9 tomorrow, follow so you don't miss it. #renewyourmind #fruitofthespirit",
+      "status": "scheduled",
+      "trial": "MANUAL"
+    },
+    {
+      "id": "7-clip1",
+      "at": "2026-12-14T12:00:00-06:00",
+      "file": "v/RYM_Part7_clip1_repent_for_what_you_dont_know.mp4",
+      "cover": "covers/7-clip1.jpg",
+      "caption": "Repent for what you know, and for what you don't know. Send this to someone who needs it. #renewyourmind #repentance",
+      "status": "scheduled"
+    },
+    {
+      "id": "7-clip2",
+      "at": "2026-12-15T12:00:00-06:00",
+      "file": "v/RYM_Part7_clip2_bad_fruit_has_a_root.mp4",
+      "cover": "covers/7-clip2.jpg",
+      "caption": "A good tree can't bring forth bad fruit. Deal with the root. Save this for the next hard day. #renewyourmind #matthew7",
+      "status": "scheduled"
+    },
+    {
+      "id": "8-clip1",
+      "at": "2026-12-16T12:00:00-06:00",
+      "file": "v/RYM_Part8_clip1_love_your_enemy.mp4",
+      "cover": "covers/8-clip1.jpg",
+      "caption": "It's not easy to love your enemy. We're called to do it anyway. Type AMEN if this is you. #renewyourmind #loveyourenemies",
+      "status": "scheduled"
+    },
+    {
+      "id": "8-clip2",
+      "at": "2026-12-17T12:00:00-06:00",
+      "file": "v/RYM_Part8_clip2_i_practice_what_i_preach.mp4",
+      "cover": "covers/8-clip2.jpg",
+      "caption": "I'm not telling you anything I'm not practicing myself. Send this to someone who needs it. #renewyourmind #fruitofthespirit",
+      "status": "scheduled"
     }
   ]
 }
