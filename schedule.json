@@ -236,8 +236,9 @@
       "file": "v/RYM_Part6_trialA.mp4",
       "cover": "covers/part6.jpg",
       "caption": "They took your time and you didn't even notice. You only have power when you're connected to the Source, so plug in. Send this to someone who needs it. Part 7 tomorrow, follow so you don't miss it. #renewyourmind #john15",
-      "status": "scheduled",
-      "trial": "MANUAL"
+      "status": "check",
+      "trial": "MANUAL",
+      "note": "Windsor timed out 12/12 9:01 AM CT; not yet in action history"
     },
     {
       "id": "part6-trialB",
