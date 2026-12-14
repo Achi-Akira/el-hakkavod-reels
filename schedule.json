@@ -335,6 +335,51 @@
       "cover": "covers/8-clip2.jpg",
       "caption": "I'm not telling you anything I'm not practicing myself. Send this to someone who needs it. #renewyourmind #fruitofthespirit",
       "status": "scheduled"
+    },
+    {
+      "id": "trw-V1",
+      "at": "2026-12-15T17:30:00-06:00",
+      "file": "v/TR_retire_wife_V1_mission.mp4",
+      "cover": "covers/trw-V1.jpg",
+      "caption": "I'm trying to retire my wife before 2027. She already wants to stop working, and Jesus is still the provider in this house. Comment if you're believing God for the same thing. #christianfamily #faithandfamily",
+      "status": "scheduled",
+      "trial": "MANUAL"
+    },
+    {
+      "id": "trw-V2",
+      "at": "2026-12-16T17:30:00-06:00",
+      "file": "v/TR_retire_wife_V2_daycare_math.mp4",
+      "cover": "covers/trw-V2.jpg",
+      "caption": "If I take a McDonald's job, my whole check goes to daycare. So I'm building something digital instead. Tell me in the comments: what would you build? #christiandad #workfromhome",
+      "status": "scheduled",
+      "trial": "MANUAL"
+    },
+    {
+      "id": "trw-V3",
+      "at": "2026-12-17T17:30:00-06:00",
+      "file": "v/TR_retire_wife_V3_community_8.mp4",
+      "cover": "covers/trw-V3.jpg",
+      "caption": "Thinking about an $8 a month community for believers: talk with me, pray together, help each other find good work. Comment IN if you'd join. #christiancommunity #kingdombusiness",
+      "status": "scheduled",
+      "trial": "MANUAL"
+    },
+    {
+      "id": "trw-V4",
+      "at": "2026-12-18T17:30:00-06:00",
+      "file": "v/TR_retire_wife_V4_devotionals.mp4",
+      "cover": "covers/trw-V4.jpg",
+      "caption": "I made 3 devotionals: one Bible-based, two that walk through the Apocrypha, 30 and 60 days. Which one would you start with? Tell me below. #dailydevotional #christianbooks",
+      "status": "scheduled",
+      "trial": "MANUAL"
+    },
+    {
+      "id": "trw-V5",
+      "at": "2026-12-19T17:30:00-06:00",
+      "file": "v/TR_retire_wife_V5_provider_bw.mp4",
+      "cover": "covers/trw-V5.jpg",
+      "caption": "Jesus is the primary provider in my house. I just want to be the secondary. Send this to a dad who gets it. #christianhusband #faithandfamily",
+      "status": "scheduled",
+      "trial": "MANUAL"
     }
   ]
 }
