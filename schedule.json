@@ -1,516 +1,542 @@
 {
-  "timezone_note": "Times are ISO 8601 with offset. Central time is -06:00 in winter.",
-  "posts": [
-    {
-      "id": "2a-clip3",
-      "at": "2026-12-01T19:00:00-06:00",
-      "file": "v/RYM_Part2A_clip3_he_already_chose_you.mp4",
-      "caption": "If you chose Him, He already chose you. #renewyourmind #chosenbygod",
-      "status": "posted",
-      "note": "confirmed via Windsor action history 12/10"
-    },
-    {
-      "id": "2a-clip1",
-      "at": "2026-12-02T12:00:00-06:00",
-      "file": "v/RYM_Part2A_clip1_identity_in_christ.mp4",
-      "caption": "Renewing your mind starts with knowing who you are in Christ. #renewyourmind #faithjourney",
-      "status": "posted",
-      "media_id": "18391729273226174",
-      "posted_via": "windsor"
-    },
-    {
-      "id": "2a-clip2",
-      "at": "2026-12-02T19:00:00-06:00",
-      "file": "v/RYM_Part2A_clip2_read_what_he_calls_you.mp4",
-      "caption": "He calls you Hephzibah. Have you read what He says about you? #renewyourmind #biblestudy",
-      "status": "posted",
-      "note": "confirmed via Windsor action history 12/10"
-    },
-    {
-      "id": "part2",
-      "at": "2026-12-03T09:00:00-06:00",
-      "file": "v/RYM_Part2_edit.mp4",
-      "caption": "Part 2: for those ready to advance the Kingdom. Watch Part 2A first. #renewyourmind #kingdomofgod",
-      "status": "posted",
-      "note": "confirmed via Windsor action history 12/10"
-    },
-    {
-      "id": "2-clip1",
-      "at": "2026-12-04T12:00:00-06:00",
-      "file": "v/RYM_Part2_clip1_want_god_here.mp4",
-      "caption": "Want God in your life? Start here. #renewyourmind #seekgod",
-      "status": "posted",
-      "media_id": "18138977530764992",
-      "posted_via": "windsor"
-    },
-    {
-      "id": "2-clip2",
-      "at": "2026-12-05T12:00:00-06:00",
-      "file": "v/RYM_Part2_clip2_money_bag_v6.mp4",
-      "caption": "You don't need it all figured out to go. #renewyourmind #faithoverfear",
-      "status": "posted",
-      "media_id": "18205216654382125",
-      "posted_via": "windsor"
-    },
-    {
-      "id": "2-clip3",
-      "at": "2026-12-06T12:00:00-06:00",
-      "file": "v/RYM_Part2_clip3_not_together.mp4",
-      "caption": "If you had it all figured out, why would you need to trust God? #renewyourmind #trustgod",
-      "status": "scheduled",
-      "cover": "covers/2-clip3.jpg"
-    },
-    {
-      "id": "2-clip4",
-      "at": "2026-12-07T12:00:00-06:00",
-      "file": "v/RYM_Part2_clip4_shake_the_dust.mp4",
-      "caption": "Not everyone will receive you. Shake it off and keep going. #renewyourmind #newcreation",
-      "status": "scheduled",
-      "cover": "covers/2-clip4.jpg"
-    },
-    {
-      "id": "part3",
-      "at": "2026-12-05T19:00:00-06:00",
-      "file": "v/RYM_Part3_edit.mp4",
-      "cover": "covers/part3.jpg",
-      "caption": "Day 3: you can prosper even in a time of turmoil, if you're really with Christ. Go read Isaiah 44. #renewyourmind #isaiah44",
-      "status": "posted",
-      "note": "confirmed via Windsor action history 12/10"
-    },
-    {
-      "id": "3-clip1",
-      "at": "2026-12-08T12:00:00-06:00",
-      "file": "v/RYM_Part3_clip1_wickedness_slows_the_kingdom.mp4",
-      "cover": "covers/3-clip1.jpg",
-      "caption": "Lying, bickering, murmuring. It's slowing the Kingdom down. #renewyourmind #holiness",
-      "status": "posted",
-      "media_id": "18031479458696824"
-    },
-    {
-      "id": "3-clip2",
-      "at": "2026-12-09T12:00:00-06:00",
-      "file": "v/RYM_Part3_clip2_prosper_in_turmoil.mp4",
-      "cover": "covers/3-clip2.jpg",
-      "caption": "Not because He makes me prosper, but because of who He is. #renewyourmind #godisprovider",
-      "status": "posted",
-      "media_id": "18021127151970774"
-    },
-    {
-      "id": "3-clip3",
-      "at": "2026-12-10T12:00:00-06:00",
-      "file": "v/RYM_Part3_clip3_others_are_flourishing.mp4",
-      "cover": "covers/3-clip3.jpg",
-      "caption": "Watching everyone else flourish while you're not? Stay with your Father. #renewyourmind #faithjourney",
-      "status": "posted",
-      "media_id": "18648187003045840"
-    },
-    {
-      "id": "3-clip4",
-      "at": "2026-12-11T12:00:00-06:00",
-      "file": "v/RYM_Part3_clip4_persecuted_but_provided_for.mp4",
-      "cover": "covers/3-clip4.jpg",
-      "caption": "They can control a lot. They can't control everything. #renewyourmind #trustgod",
-      "status": "posted",
-      "media_id": "18035246594687406"
-    },
-    {
-      "id": "3-clip5",
-      "at": "2026-12-13T12:00:00-06:00",
-      "file": "v/RYM_Part3_clip5_it_wont_come_near_you.mp4",
-      "cover": "covers/3-clip5.jpg",
-      "caption": "Darkness is coming, but it will not come near your dwelling. Save this for the next hard day. #renewyourmind #psalm91",
-      "status": "posted",
-      "media_id": "18119613326014881"
-    },
-    {
-      "id": "part4",
-      "at": "2026-12-09T19:00:00-06:00",
-      "file": "v/RYM_Part4_edit.mp4",
-      "cover": "covers/part4.jpg",
-      "caption": "Day 4: renew your mind and get your life together. My book It Is Written is FREE. Grab the free PDF, link in bio. This book is not for profit. The paperback is only there if you'd rather hold a copy in your hands. #renewyourmind #scripture",
-      "status": "posted",
-      "note": "confirmed via Windsor action history 12/10"
-    },
-    {
-      "id": "part4-trialA",
-      "at": "2026-12-10T09:00:00-06:00",
-      "file": "v/RYM_Part4_trialA.mp4",
-      "cover": "covers/part4.jpg",
-      "caption": "Day 4: renew your mind and get your life together. My book It Is Written is FREE. Grab the free PDF, link in bio. This book is not for profit. The paperback is only there if you'd rather hold a copy in your hands. #renewyourmind #scripture",
-      "trial": "MANUAL",
-      "status": "posted",
-      "media_id": "17966395242269680",
-      "note": "posted early 12/9 ~1:15 PM CT on user request"
-    },
-    {
-      "id": "part4-trialB",
-      "at": "2026-12-10T15:00:00-06:00",
-      "file": "v/RYM_Part4_trialB.mp4",
-      "cover": "covers/part4.jpg",
-      "caption": "Day 4: renew your mind and get your life together. My book It Is Written is FREE. Grab the free PDF, link in bio. This book is not for profit. The paperback is only there if you'd rather hold a copy in your hands. #renewyourmind #scripture",
-      "trial": "MANUAL",
-      "status": "posted",
-      "media_id": "18174578962484269",
-      "note": "posted early 12/9 ~1:15 PM CT on user request"
-    },
-    {
-      "id": "part1-trialB",
-      "at": "2026-12-09T13:40:00-06:00",
-      "file": "v/RYM_Part1_trialB.mp4",
-      "trial": "MANUAL",
-      "status": "posted",
-      "media_id": "18148886884591330"
-    },
-    {
-      "id": "part2a-trialB",
-      "at": "2026-12-09T13:40:00-06:00",
-      "file": "v/RYM_Part2A_trialB.mp4",
-      "trial": "MANUAL",
-      "status": "posted",
-      "media_id": "18125542465945782"
-    },
-    {
-      "id": "part2-trialB",
-      "at": "2026-12-09T13:40:00-06:00",
-      "file": "v/RYM_Part2_trialB.mp4",
-      "trial": "MANUAL",
-      "status": "posted",
-      "media_id": "18111456980341754"
-    },
-    {
-      "id": "part3-trialB",
-      "at": "2026-12-09T13:40:00-06:00",
-      "file": "v/RYM_Part3_trialB.mp4",
-      "trial": "MANUAL",
-      "status": "posted",
-      "note": "confirmed via Windsor action history 12/10"
-    },
-    {
-      "id": "part5",
-      "at": "2026-12-10T19:00:00-06:00",
-      "file": "v/RYM_Part5_edit.mp4",
-      "cover": "covers/part5.jpg",
-      "caption": "Day 5: most people won't notice their time with God slipping away. Don't be most people. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #prayer",
-      "status": "posted",
-      "media_id": "18583423816072440"
-    },
-    {
-      "id": "part6",
-      "at": "2026-12-11T19:00:00-06:00",
-      "file": "v/RYM_Part6_edit.mp4",
-      "cover": "covers/part6.jpg",
-      "caption": "They took your time and you didn't even notice. You only have power when you're connected to the Source, so plug in. Send this to someone who needs it. Part 7 tomorrow, follow so you don't miss it. #renewyourmind #john15",
-      "status": "posted",
-      "media_id": "18652168414041222"
-    },
-    {
-      "id": "bonus-book",
-      "at": "2026-12-12T12:00:00-06:00",
-      "file": "v/RYM_bonus_book_promo.mp4",
-      "cover": "covers/bonus-book.jpg",
-      "caption": "Over a thousand scriptures to speak over your life, for every battle of the mind. Save this for the next hard day. My book It Is Written is a free PDF, link in bio. It's not for profit, so grab the free copy. #renewyourmind #scripture",
-      "status": "posted",
-      "media_id": "18150203494603422"
-    },
-    {
-      "id": "part5-trialA",
-      "at": "2026-12-11T09:00:00-06:00",
-      "file": "v/RYM_Part5_trialA.mp4",
-      "cover": "covers/part5.jpg",
-      "caption": "Day 5: most people won't notice their time with God slipping away. Don't be most people. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #prayer",
-      "status": "posted",
-      "trial": "MANUAL",
-      "note": "Windsor call timed out; get_action_history shows succeeded 2026-12-11 15:01 UTC"
-    },
-    {
-      "id": "part5-trialB",
-      "at": "2026-12-11T15:00:00-06:00",
-      "file": "v/RYM_Part5_trialB.mp4",
-      "cover": "covers/part5.jpg",
-      "caption": "Day 5: most people won't notice their time with God slipping away. Don't be most people. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #prayer",
-      "status": "posted",
-      "trial": "MANUAL",
-      "media_id": "18512714233096443"
-    },
-    {
-      "id": "part6-trialA",
-      "at": "2026-12-12T09:00:00-06:00",
-      "file": "v/RYM_Part6_trialA.mp4",
-      "cover": "covers/part6.jpg",
-      "caption": "They took your time and you didn't even notice. You only have power when you're connected to the Source, so plug in. Send this to someone who needs it. Part 7 tomorrow, follow so you don't miss it. #renewyourmind #john15",
-      "status": "posted",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "part6-trialB",
-      "at": "2026-12-12T15:00:00-06:00",
-      "file": "v/RYM_Part6_trialB.mp4",
-      "cover": "covers/part6.jpg",
-      "caption": "They took your time and you didn't even notice. You only have power when you're connected to the Source, so plug in. Send this to someone who needs it. Part 7 tonight, follow so you don't miss it. #renewyourmind #john15",
-      "status": "posted",
-      "trial": "MANUAL",
-      "media_id": "18174153700473576"
-    },
-    {
-      "id": "part7",
-      "at": "2026-12-12T19:00:00-06:00",
-      "file": "v/RYM_Part7_edit.mp4",
-      "cover": "covers/part7.jpg",
-      "caption": "You need to repent for what you know you did, and for what came down through your bloodline. Type AMEN if this is you. Part 8 tomorrow, follow so you don't miss it. #renewyourmind #repentance",
-      "status": "posted"
-    },
-    {
-      "id": "part7-trialA",
-      "at": "2026-12-13T09:00:00-06:00",
-      "file": "v/RYM_Part7_trialA.mp4",
-      "cover": "covers/part7.jpg",
-      "caption": "You need to repent for what you know you did, and for what came down through your bloodline. Type AMEN if this is you. Part 8 tonight, follow so you don't miss it. #renewyourmind #repentance",
-      "status": "posted",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "part7-trialB",
-      "at": "2026-12-13T15:00:00-06:00",
-      "file": "v/RYM_Part7_trialB.mp4",
-      "cover": "covers/part7.jpg",
-      "caption": "You need to repent for what you know you did, and for what came down through your bloodline. Type AMEN if this is you. Part 8 tonight, follow so you don't miss it. #renewyourmind #repentance",
-      "status": "posted",
-      "trial": "MANUAL",
-      "note": "Windsor timed out 12/13 3:01 PM CT; verify with get_action_history at the 7 PM run"
-    },
-    {
-      "id": "part8",
-      "at": "2026-12-13T19:00:00-06:00",
-      "file": "v/RYM_Part8_edit.mp4",
-      "cover": "covers/part8.jpg",
-      "caption": "After you repent, you replant. Uproot the bad fruit and grow the fruit of the Spirit. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #fruitofthespirit",
-      "status": "posted"
-    },
-    {
-      "id": "part8-trialA",
-      "at": "2026-12-14T09:00:00-06:00",
-      "file": "v/RYM_Part8_trialA.mp4",
-      "cover": "covers/part8.jpg",
-      "caption": "After you repent, you replant. Uproot the bad fruit and grow the fruit of the Spirit. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #fruitofthespirit",
-      "status": "posted",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "part8-trialB",
-      "at": "2026-12-14T15:00:00-06:00",
-      "file": "v/RYM_Part8_trialB.mp4",
-      "cover": "covers/part8.jpg",
-      "caption": "After you repent, you replant. Uproot the bad fruit and grow the fruit of the Spirit. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #fruitofthespirit",
-      "status": "posted",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "7-clip1",
-      "at": "2026-12-14T12:00:00-06:00",
-      "file": "v/RYM_Part7_clip1_repent_for_what_you_dont_know.mp4",
-      "cover": "covers/7-clip1.jpg",
-      "caption": "Repent for what you know, and for what you don't know. Send this to someone who needs it. #renewyourmind #repentance",
-      "status": "posted",
-      "media_id": "18115583294521782"
-    },
-    {
-      "id": "7-clip2",
-      "at": "2026-12-15T12:00:00-06:00",
-      "file": "v/RYM_Part7_clip2_bad_fruit_has_a_root.mp4",
-      "cover": "covers/7-clip2.jpg",
-      "caption": "A good tree can't bring forth bad fruit. Deal with the root. Save this for the next hard day. #renewyourmind #matthew7",
-      "status": "posted"
-    },
-    {
-      "id": "8-clip1",
-      "at": "2026-12-16T12:00:00-06:00",
-      "file": "v/RYM_Part8_clip1_love_your_enemy.mp4",
-      "cover": "covers/8-clip1.jpg",
-      "caption": "It's not easy to love your enemy. We're called to do it anyway. Type AMEN if this is you. #renewyourmind #loveyourenemies",
-      "status": "posted",
-      "media_id": "17918433477480750"
-    },
-    {
-      "id": "8-clip2",
-      "at": "2026-12-17T12:00:00-06:00",
-      "file": "v/RYM_Part8_clip2_i_practice_what_i_preach.mp4",
-      "cover": "covers/8-clip2.jpg",
-      "caption": "I'm not telling you anything I'm not practicing myself. Send this to someone who needs it. #renewyourmind #fruitofthespirit",
-      "status": "scheduled"
-    },
-    {
-      "id": "trw-V1",
-      "at": "2026-12-15T17:30:00-06:00",
-      "file": "v/TR_retire_wife_V1_mission.mp4",
-      "cover": "covers/trw-V1.jpg",
-      "caption": "I'm trying to retire my wife before 2027. She already wants to stop working, and Jesus is still the provider in this house. Comment if you're believing God for the same thing. #christianfamily #faithandfamily",
-      "status": "posted",
-      "trial": "MANUAL",
-      "media_id": "18093457931261763"
-    },
-    {
-      "id": "trw-V2",
-      "at": "2026-12-16T17:30:00-06:00",
-      "file": "v/TR_retire_wife_V2_daycare_math.mp4",
-      "cover": "covers/trw-V2.jpg",
-      "caption": "If I take a McDonald's job, my whole check goes to daycare. So I'm building something digital instead. Tell me in the comments: what would you build? #christiandad #workfromhome",
-      "status": "scheduled",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "trw-V3",
-      "at": "2026-12-17T17:30:00-06:00",
-      "file": "v/TR_retire_wife_V3_community_8.mp4",
-      "cover": "covers/trw-V3.jpg",
-      "caption": "Thinking about an $8 a month community for believers: talk with me, pray together, help each other find good work. Comment IN if you'd join. #christiancommunity #kingdombusiness",
-      "status": "scheduled",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "trw-V4",
-      "at": "2026-12-18T17:30:00-06:00",
-      "file": "v/TR_retire_wife_V4_devotionals.mp4",
-      "cover": "covers/trw-V4.jpg",
-      "caption": "I made 3 devotionals: one Bible-based, two that walk through the Apocrypha, 30 and 60 days. Which one would you start with? Tell me below. #dailydevotional #christianbooks",
-      "status": "scheduled",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "trw-V5",
-      "at": "2026-12-19T17:30:00-06:00",
-      "file": "v/TR_retire_wife_V5_provider_bw.mp4",
-      "cover": "covers/trw-V5.jpg",
-      "caption": "Jesus is the primary provider in my house. I just want to be the secondary. Send this to a dad who gets it. #christianhusband #faithandfamily",
-      "status": "scheduled",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "part9",
-      "at": "2026-12-14T19:00:00-06:00",
-      "file": "v/RYM_Part9_edit.mp4",
-      "cover": "covers/part9.jpg",
-      "caption": "The devil will tell you nobody's watching. Do what God told you to do anyway, the results are His job. Save this for the next hard day. More of the series is coming, follow so you don't miss it. #renewyourmind #consistency",
-      "status": "posted"
-    },
-    {
-      "id": "part9-trialA",
-      "at": "2026-12-15T09:00:00-06:00",
-      "file": "v/RYM_Part9_trialA.mp4",
-      "cover": "covers/part9.jpg",
-      "caption": "The devil will tell you nobody's watching. Do what God told you to do anyway, the results are His job. Save this for the next hard day. More of the series is coming, follow so you don't miss it. #renewyourmind #consistency",
-      "status": "posted",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "part9-trialB",
-      "at": "2026-12-15T15:00:00-06:00",
-      "file": "v/RYM_Part9_trialB.mp4",
-      "cover": "covers/part9.jpg",
-      "caption": "The devil will tell you nobody's watching. Do what God told you to do anyway, the results are His job. Save this for the next hard day. More of the series is coming, follow so you don't miss it. #renewyourmind #consistency",
-      "status": "posted",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "9-clip1",
-      "at": "2026-12-18T21:00:00-06:00",
-      "file": "v/RYM_Part9_clip1_results_are_gods_job.mp4",
-      "cover": "covers/9-clip1.jpg",
-      "caption": "Do what you're supposed to be doing. The results are up to God. Send this to someone who needs it. #renewyourmind #consistency",
-      "status": "scheduled"
-    },
-    {
-      "id": "9-clip2",
-      "at": "2026-12-20T21:00:00-06:00",
-      "file": "v/RYM_Part9_clip2_look_for_the_small_wins.mp4",
-      "cover": "covers/9-clip2.jpg",
-      "caption": "God isn't targeting the millions yet. Look for the small wins. Type AMEN if this is you. #renewyourmind #faithjourney",
-      "status": "scheduled"
-    },
-    {
-      "id": "9-clip3",
-      "at": "2026-12-21T21:00:00-06:00",
-      "file": "v/RYM_Part9_clip3_speak_life.mp4",
-      "cover": "covers/9-clip3.jpg",
-      "caption": "The devil is constantly speaking death. Speak life over yourself. Save this for the next hard day. #renewyourmind #speaklife",
-      "status": "scheduled"
-    },
-    {
-      "id": "part10",
-      "at": "2026-12-16T19:00:00-06:00",
-      "file": "v/RYM_Part10_edit.mp4",
-      "cover": "covers/part10.jpg",
-      "caption": "God already accounted for your doubt. It doesn't cancel your calling, so stop doubting yourself. Type AMEN if this is you. More of the series is coming, follow so you don't miss it. #renewyourmind #faithoverdoubt",
-      "status": "scheduled"
-    },
-    {
-      "id": "part10-trialA",
-      "at": "2026-12-17T09:00:00-06:00",
-      "file": "v/RYM_Part10_trialA.mp4",
-      "cover": "covers/part10.jpg",
-      "caption": "God already accounted for your doubt. It doesn't cancel your calling, so stop doubting yourself. Type AMEN if this is you. More of the series is coming, follow so you don't miss it. #renewyourmind #faithoverdoubt",
-      "status": "scheduled",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "part10-trialB",
-      "at": "2026-12-17T15:00:00-06:00",
-      "file": "v/RYM_Part10_trialB.mp4",
-      "cover": "covers/part10.jpg",
-      "caption": "God already accounted for your doubt. It doesn't cancel your calling, so stop doubting yourself. Type AMEN if this is you. More of the series is coming, follow so you don't miss it. #renewyourmind #faithoverdoubt",
-      "status": "scheduled",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "part11",
-      "at": "2026-12-17T19:00:00-06:00",
-      "file": "v/RYM_Part11_edit.mp4",
-      "cover": "covers/part11.jpg",
-      "caption": "It may not seem like it right now, but you are chosen. God wants you, and you're loved. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #chosen",
-      "status": "scheduled"
-    },
-    {
-      "id": "part11-trialA",
-      "at": "2026-12-18T09:00:00-06:00",
-      "file": "v/RYM_Part11_trialA.mp4",
-      "cover": "covers/part11.jpg",
-      "caption": "It may not seem like it right now, but you are chosen. God wants you, and you're loved. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #chosen",
-      "status": "scheduled",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "part11-trialB",
-      "at": "2026-12-18T15:00:00-06:00",
-      "file": "v/RYM_Part11_trialB.mp4",
-      "cover": "covers/part11.jpg",
-      "caption": "It may not seem like it right now, but you are chosen. God wants you, and you're loved. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #chosen",
-      "status": "scheduled",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "part13",
-      "at": "2026-12-18T19:00:00-06:00",
-      "file": "v/RYM_Part13_edit.mp4",
-      "cover": "covers/part13.jpg",
-      "caption": "Don't wait for the perfect scenario to do what God is calling you to do. Don't pack a bag, just go. Save this for the next hard day. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #faithoverfear",
-      "status": "scheduled"
-    },
-    {
-      "id": "part13-trialA",
-      "at": "2026-12-19T09:30:00-06:00",
-      "file": "v/RYM_Part13_trialA.mp4",
-      "cover": "covers/part13.jpg",
-      "caption": "Don't wait for the perfect scenario to do what God is calling you to do. Don't pack a bag, just go. Save this for the next hard day. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #faithoverfear",
-      "status": "scheduled",
-      "trial": "MANUAL"
-    },
-    {
-      "id": "part13-trialB",
-      "at": "2026-12-19T15:30:00-06:00",
-      "file": "v/RYM_Part13_trialB.mp4",
-      "cover": "covers/part13.jpg",
-      "caption": "Don't wait for the perfect scenario to do what God is calling you to do. Don't pack a bag, just go. Save this for the next hard day. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #faithoverfear",
-      "status": "scheduled",
-      "trial": "MANUAL"
-    }
-  ]
+ "timezone_note": "Times are ISO 8601 with offset. Central time is -06:00 in winter.",
+ "posts": [
+  {
+   "id": "2a-clip3",
+   "at": "2026-12-01T19:00:00-06:00",
+   "file": "v/RYM_Part2A_clip3_he_already_chose_you.mp4",
+   "caption": "If you chose Him, He already chose you. #renewyourmind #chosenbygod",
+   "status": "posted",
+   "note": "confirmed via Windsor action history 12/10"
+  },
+  {
+   "id": "2a-clip1",
+   "at": "2026-12-02T12:00:00-06:00",
+   "file": "v/RYM_Part2A_clip1_identity_in_christ.mp4",
+   "caption": "Renewing your mind starts with knowing who you are in Christ. #renewyourmind #faithjourney",
+   "status": "posted",
+   "media_id": "18391729273226174",
+   "posted_via": "windsor"
+  },
+  {
+   "id": "2a-clip2",
+   "at": "2026-12-02T19:00:00-06:00",
+   "file": "v/RYM_Part2A_clip2_read_what_he_calls_you.mp4",
+   "caption": "He calls you Hephzibah. Have you read what He says about you? #renewyourmind #biblestudy",
+   "status": "posted",
+   "note": "confirmed via Windsor action history 12/10"
+  },
+  {
+   "id": "part2",
+   "at": "2026-12-03T09:00:00-06:00",
+   "file": "v/RYM_Part2_edit.mp4",
+   "caption": "Part 2: for those ready to advance the Kingdom. Watch Part 2A first. #renewyourmind #kingdomofgod",
+   "status": "posted",
+   "note": "confirmed via Windsor action history 12/10"
+  },
+  {
+   "id": "2-clip1",
+   "at": "2026-12-04T12:00:00-06:00",
+   "file": "v/RYM_Part2_clip1_want_god_here.mp4",
+   "caption": "Want God in your life? Start here. #renewyourmind #seekgod",
+   "status": "posted",
+   "media_id": "18138977530764992",
+   "posted_via": "windsor"
+  },
+  {
+   "id": "2-clip2",
+   "at": "2026-12-05T12:00:00-06:00",
+   "file": "v/RYM_Part2_clip2_money_bag_v6.mp4",
+   "caption": "You don't need it all figured out to go. #renewyourmind #faithoverfear",
+   "status": "posted",
+   "media_id": "18205216654382125",
+   "posted_via": "windsor"
+  },
+  {
+   "id": "2-clip3",
+   "at": "2026-12-06T12:00:00-06:00",
+   "file": "v/RYM_Part2_clip3_not_together.mp4",
+   "caption": "If you had it all figured out, why would you need to trust God? #renewyourmind #trustgod",
+   "status": "scheduled",
+   "cover": "covers/2-clip3.jpg"
+  },
+  {
+   "id": "2-clip4",
+   "at": "2026-12-07T12:00:00-06:00",
+   "file": "v/RYM_Part2_clip4_shake_the_dust.mp4",
+   "caption": "Not everyone will receive you. Shake it off and keep going. #renewyourmind #newcreation",
+   "status": "scheduled",
+   "cover": "covers/2-clip4.jpg"
+  },
+  {
+   "id": "part3",
+   "at": "2026-12-05T19:00:00-06:00",
+   "file": "v/RYM_Part3_edit.mp4",
+   "cover": "covers/part3.jpg",
+   "caption": "Day 3: you can prosper even in a time of turmoil, if you're really with Christ. Go read Isaiah 44. #renewyourmind #isaiah44",
+   "status": "posted",
+   "note": "confirmed via Windsor action history 12/10"
+  },
+  {
+   "id": "3-clip1",
+   "at": "2026-12-08T12:00:00-06:00",
+   "file": "v/RYM_Part3_clip1_wickedness_slows_the_kingdom.mp4",
+   "cover": "covers/3-clip1.jpg",
+   "caption": "Lying, bickering, murmuring. It's slowing the Kingdom down. #renewyourmind #holiness",
+   "status": "posted",
+   "media_id": "18031479458696824"
+  },
+  {
+   "id": "3-clip2",
+   "at": "2026-12-09T12:00:00-06:00",
+   "file": "v/RYM_Part3_clip2_prosper_in_turmoil.mp4",
+   "cover": "covers/3-clip2.jpg",
+   "caption": "Not because He makes me prosper, but because of who He is. #renewyourmind #godisprovider",
+   "status": "posted",
+   "media_id": "18021127151970774"
+  },
+  {
+   "id": "3-clip3",
+   "at": "2026-12-10T12:00:00-06:00",
+   "file": "v/RYM_Part3_clip3_others_are_flourishing.mp4",
+   "cover": "covers/3-clip3.jpg",
+   "caption": "Watching everyone else flourish while you're not? Stay with your Father. #renewyourmind #faithjourney",
+   "status": "posted",
+   "media_id": "18648187003045840"
+  },
+  {
+   "id": "3-clip4",
+   "at": "2026-12-11T12:00:00-06:00",
+   "file": "v/RYM_Part3_clip4_persecuted_but_provided_for.mp4",
+   "cover": "covers/3-clip4.jpg",
+   "caption": "They can control a lot. They can't control everything. #renewyourmind #trustgod",
+   "status": "posted",
+   "media_id": "18035246594687406"
+  },
+  {
+   "id": "3-clip5",
+   "at": "2026-12-13T12:00:00-06:00",
+   "file": "v/RYM_Part3_clip5_it_wont_come_near_you.mp4",
+   "cover": "covers/3-clip5.jpg",
+   "caption": "Darkness is coming, but it will not come near your dwelling. Save this for the next hard day. #renewyourmind #psalm91",
+   "status": "posted",
+   "media_id": "18119613326014881"
+  },
+  {
+   "id": "part4",
+   "at": "2026-12-09T19:00:00-06:00",
+   "file": "v/RYM_Part4_edit.mp4",
+   "cover": "covers/part4.jpg",
+   "caption": "Day 4: renew your mind and get your life together. My book It Is Written is FREE. Grab the free PDF, link in bio. This book is not for profit. The paperback is only there if you'd rather hold a copy in your hands. #renewyourmind #scripture",
+   "status": "posted",
+   "note": "confirmed via Windsor action history 12/10"
+  },
+  {
+   "id": "part4-trialA",
+   "at": "2026-12-10T09:00:00-06:00",
+   "file": "v/RYM_Part4_trialA.mp4",
+   "cover": "covers/part4.jpg",
+   "caption": "Day 4: renew your mind and get your life together. My book It Is Written is FREE. Grab the free PDF, link in bio. This book is not for profit. The paperback is only there if you'd rather hold a copy in your hands. #renewyourmind #scripture",
+   "trial": "MANUAL",
+   "status": "posted",
+   "media_id": "17966395242269680",
+   "note": "posted early 12/9 ~1:15 PM CT on user request"
+  },
+  {
+   "id": "part4-trialB",
+   "at": "2026-12-10T15:00:00-06:00",
+   "file": "v/RYM_Part4_trialB.mp4",
+   "cover": "covers/part4.jpg",
+   "caption": "Day 4: renew your mind and get your life together. My book It Is Written is FREE. Grab the free PDF, link in bio. This book is not for profit. The paperback is only there if you'd rather hold a copy in your hands. #renewyourmind #scripture",
+   "trial": "MANUAL",
+   "status": "posted",
+   "media_id": "18174578962484269",
+   "note": "posted early 12/9 ~1:15 PM CT on user request"
+  },
+  {
+   "id": "part1-trialB",
+   "at": "2026-12-09T13:40:00-06:00",
+   "file": "v/RYM_Part1_trialB.mp4",
+   "trial": "MANUAL",
+   "status": "posted",
+   "media_id": "18148886884591330"
+  },
+  {
+   "id": "part2a-trialB",
+   "at": "2026-12-09T13:40:00-06:00",
+   "file": "v/RYM_Part2A_trialB.mp4",
+   "trial": "MANUAL",
+   "status": "posted",
+   "media_id": "18125542465945782"
+  },
+  {
+   "id": "part2-trialB",
+   "at": "2026-12-09T13:40:00-06:00",
+   "file": "v/RYM_Part2_trialB.mp4",
+   "trial": "MANUAL",
+   "status": "posted",
+   "media_id": "18111456980341754"
+  },
+  {
+   "id": "part3-trialB",
+   "at": "2026-12-09T13:40:00-06:00",
+   "file": "v/RYM_Part3_trialB.mp4",
+   "trial": "MANUAL",
+   "status": "posted",
+   "note": "confirmed via Windsor action history 12/10"
+  },
+  {
+   "id": "part5",
+   "at": "2026-12-10T19:00:00-06:00",
+   "file": "v/RYM_Part5_edit.mp4",
+   "cover": "covers/part5.jpg",
+   "caption": "Day 5: most people won't notice their time with God slipping away. Don't be most people. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #prayer",
+   "status": "posted",
+   "media_id": "18583423816072440"
+  },
+  {
+   "id": "part6",
+   "at": "2026-12-11T19:00:00-06:00",
+   "file": "v/RYM_Part6_edit.mp4",
+   "cover": "covers/part6.jpg",
+   "caption": "They took your time and you didn't even notice. You only have power when you're connected to the Source, so plug in. Send this to someone who needs it. Part 7 tomorrow, follow so you don't miss it. #renewyourmind #john15",
+   "status": "posted",
+   "media_id": "18652168414041222"
+  },
+  {
+   "id": "bonus-book",
+   "at": "2026-12-12T12:00:00-06:00",
+   "file": "v/RYM_bonus_book_promo.mp4",
+   "cover": "covers/bonus-book.jpg",
+   "caption": "Over a thousand scriptures to speak over your life, for every battle of the mind. Save this for the next hard day. My book It Is Written is a free PDF, link in bio. It's not for profit, so grab the free copy. #renewyourmind #scripture",
+   "status": "posted",
+   "media_id": "18150203494603422"
+  },
+  {
+   "id": "part5-trialA",
+   "at": "2026-12-11T09:00:00-06:00",
+   "file": "v/RYM_Part5_trialA.mp4",
+   "cover": "covers/part5.jpg",
+   "caption": "Day 5: most people won't notice their time with God slipping away. Don't be most people. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #prayer",
+   "status": "posted",
+   "trial": "MANUAL",
+   "note": "Windsor call timed out; get_action_history shows succeeded 2026-12-11 15:01 UTC"
+  },
+  {
+   "id": "part5-trialB",
+   "at": "2026-12-11T15:00:00-06:00",
+   "file": "v/RYM_Part5_trialB.mp4",
+   "cover": "covers/part5.jpg",
+   "caption": "Day 5: most people won't notice their time with God slipping away. Don't be most people. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #prayer",
+   "status": "posted",
+   "trial": "MANUAL",
+   "media_id": "18512714233096443"
+  },
+  {
+   "id": "part6-trialA",
+   "at": "2026-12-12T09:00:00-06:00",
+   "file": "v/RYM_Part6_trialA.mp4",
+   "cover": "covers/part6.jpg",
+   "caption": "They took your time and you didn't even notice. You only have power when you're connected to the Source, so plug in. Send this to someone who needs it. Part 7 tomorrow, follow so you don't miss it. #renewyourmind #john15",
+   "status": "posted",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part6-trialB",
+   "at": "2026-12-12T15:00:00-06:00",
+   "file": "v/RYM_Part6_trialB.mp4",
+   "cover": "covers/part6.jpg",
+   "caption": "They took your time and you didn't even notice. You only have power when you're connected to the Source, so plug in. Send this to someone who needs it. Part 7 tonight, follow so you don't miss it. #renewyourmind #john15",
+   "status": "posted",
+   "trial": "MANUAL",
+   "media_id": "18174153700473576"
+  },
+  {
+   "id": "part7",
+   "at": "2026-12-12T19:00:00-06:00",
+   "file": "v/RYM_Part7_edit.mp4",
+   "cover": "covers/part7.jpg",
+   "caption": "You need to repent for what you know you did, and for what came down through your bloodline. Type AMEN if this is you. Part 8 tomorrow, follow so you don't miss it. #renewyourmind #repentance",
+   "status": "posted"
+  },
+  {
+   "id": "part7-trialA",
+   "at": "2026-12-13T09:00:00-06:00",
+   "file": "v/RYM_Part7_trialA.mp4",
+   "cover": "covers/part7.jpg",
+   "caption": "You need to repent for what you know you did, and for what came down through your bloodline. Type AMEN if this is you. Part 8 tonight, follow so you don't miss it. #renewyourmind #repentance",
+   "status": "posted",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part7-trialB",
+   "at": "2026-12-13T15:00:00-06:00",
+   "file": "v/RYM_Part7_trialB.mp4",
+   "cover": "covers/part7.jpg",
+   "caption": "You need to repent for what you know you did, and for what came down through your bloodline. Type AMEN if this is you. Part 8 tonight, follow so you don't miss it. #renewyourmind #repentance",
+   "status": "posted",
+   "trial": "MANUAL",
+   "note": "Windsor timed out 12/13 3:01 PM CT; verify with get_action_history at the 7 PM run"
+  },
+  {
+   "id": "part8",
+   "at": "2026-12-13T19:00:00-06:00",
+   "file": "v/RYM_Part8_edit.mp4",
+   "cover": "covers/part8.jpg",
+   "caption": "After you repent, you replant. Uproot the bad fruit and grow the fruit of the Spirit. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #fruitofthespirit",
+   "status": "posted"
+  },
+  {
+   "id": "part8-trialA",
+   "at": "2026-12-14T09:00:00-06:00",
+   "file": "v/RYM_Part8_trialA.mp4",
+   "cover": "covers/part8.jpg",
+   "caption": "After you repent, you replant. Uproot the bad fruit and grow the fruit of the Spirit. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #fruitofthespirit",
+   "status": "posted",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part8-trialB",
+   "at": "2026-12-14T15:00:00-06:00",
+   "file": "v/RYM_Part8_trialB.mp4",
+   "cover": "covers/part8.jpg",
+   "caption": "After you repent, you replant. Uproot the bad fruit and grow the fruit of the Spirit. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #fruitofthespirit",
+   "status": "posted",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "7-clip1",
+   "at": "2026-12-14T12:00:00-06:00",
+   "file": "v/RYM_Part7_clip1_repent_for_what_you_dont_know.mp4",
+   "cover": "covers/7-clip1.jpg",
+   "caption": "Repent for what you know, and for what you don't know. Send this to someone who needs it. #renewyourmind #repentance",
+   "status": "posted",
+   "media_id": "18115583294521782"
+  },
+  {
+   "id": "7-clip2",
+   "at": "2026-12-15T12:00:00-06:00",
+   "file": "v/RYM_Part7_clip2_bad_fruit_has_a_root.mp4",
+   "cover": "covers/7-clip2.jpg",
+   "caption": "A good tree can't bring forth bad fruit. Deal with the root. Save this for the next hard day. #renewyourmind #matthew7",
+   "status": "posted"
+  },
+  {
+   "id": "8-clip1",
+   "at": "2026-12-16T12:00:00-06:00",
+   "file": "v/RYM_Part8_clip1_love_your_enemy.mp4",
+   "cover": "covers/8-clip1.jpg",
+   "caption": "It's not easy to love your enemy. We're called to do it anyway. Type AMEN if this is you. #renewyourmind #loveyourenemies",
+   "status": "posted",
+   "media_id": "17918433477480750"
+  },
+  {
+   "id": "8-clip2",
+   "at": "2026-12-17T12:00:00-06:00",
+   "file": "v/RYM_Part8_clip2_i_practice_what_i_preach.mp4",
+   "cover": "covers/8-clip2.jpg",
+   "caption": "I'm not telling you anything I'm not practicing myself. Send this to someone who needs it. #renewyourmind #fruitofthespirit",
+   "status": "scheduled"
+  },
+  {
+   "id": "trw-V1",
+   "at": "2026-12-15T17:30:00-06:00",
+   "file": "v/TR_retire_wife_V1_mission.mp4",
+   "cover": "covers/trw-V1.jpg",
+   "caption": "I'm trying to retire my wife before 2027. She already wants to stop working, and Jesus is still the provider in this house. Comment if you're believing God for the same thing. #christianfamily #faithandfamily",
+   "status": "posted",
+   "trial": "MANUAL",
+   "media_id": "18093457931261763"
+  },
+  {
+   "id": "trw-V2",
+   "at": "2026-12-16T17:30:00-06:00",
+   "file": "v/TR_retire_wife_V2_daycare_math.mp4",
+   "cover": "covers/trw-V2.jpg",
+   "caption": "If I take a McDonald's job, my whole check goes to daycare. So I'm building something digital instead. Tell me in the comments: what would you build? #christiandad #workfromhome",
+   "status": "posted",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "trw-V3",
+   "at": "2026-12-17T17:30:00-06:00",
+   "file": "v/TR_retire_wife_V3_community_8.mp4",
+   "cover": "covers/trw-V3.jpg",
+   "caption": "Thinking about an $8 a month community for believers: talk with me, pray together, help each other find good work. Comment IN if you'd join. #christiancommunity #kingdombusiness",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "trw-V4",
+   "at": "2026-12-18T17:30:00-06:00",
+   "file": "v/TR_retire_wife_V4_devotionals.mp4",
+   "cover": "covers/trw-V4.jpg",
+   "caption": "I made 3 devotionals: one Bible-based, two that walk through the Apocrypha, 30 and 60 days. Which one would you start with? Tell me below. #dailydevotional #christianbooks",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "trw-V5",
+   "at": "2026-12-19T17:30:00-06:00",
+   "file": "v/TR_retire_wife_V5_provider_bw.mp4",
+   "cover": "covers/trw-V5.jpg",
+   "caption": "Jesus is the primary provider in my house. I just want to be the secondary. Send this to a dad who gets it. #christianhusband #faithandfamily",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part9",
+   "at": "2026-12-14T19:00:00-06:00",
+   "file": "v/RYM_Part9_edit.mp4",
+   "cover": "covers/part9.jpg",
+   "caption": "The devil will tell you nobody's watching. Do what God told you to do anyway, the results are His job. Save this for the next hard day. More of the series is coming, follow so you don't miss it. #renewyourmind #consistency",
+   "status": "posted"
+  },
+  {
+   "id": "part9-trialA",
+   "at": "2026-12-15T09:00:00-06:00",
+   "file": "v/RYM_Part9_trialA.mp4",
+   "cover": "covers/part9.jpg",
+   "caption": "The devil will tell you nobody's watching. Do what God told you to do anyway, the results are His job. Save this for the next hard day. More of the series is coming, follow so you don't miss it. #renewyourmind #consistency",
+   "status": "posted",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part9-trialB",
+   "at": "2026-12-15T15:00:00-06:00",
+   "file": "v/RYM_Part9_trialB.mp4",
+   "cover": "covers/part9.jpg",
+   "caption": "The devil will tell you nobody's watching. Do what God told you to do anyway, the results are His job. Save this for the next hard day. More of the series is coming, follow so you don't miss it. #renewyourmind #consistency",
+   "status": "posted",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "9-clip1",
+   "at": "2026-12-18T21:00:00-06:00",
+   "file": "v/RYM_Part9_clip1_results_are_gods_job.mp4",
+   "cover": "covers/9-clip1.jpg",
+   "caption": "Do what you're supposed to be doing. The results are up to God. Send this to someone who needs it. #renewyourmind #consistency",
+   "status": "scheduled"
+  },
+  {
+   "id": "9-clip2",
+   "at": "2026-12-20T21:00:00-06:00",
+   "file": "v/RYM_Part9_clip2_look_for_the_small_wins.mp4",
+   "cover": "covers/9-clip2.jpg",
+   "caption": "God isn't targeting the millions yet. Look for the small wins. Type AMEN if this is you. #renewyourmind #faithjourney",
+   "status": "scheduled"
+  },
+  {
+   "id": "9-clip3",
+   "at": "2026-12-21T21:00:00-06:00",
+   "file": "v/RYM_Part9_clip3_speak_life.mp4",
+   "cover": "covers/9-clip3.jpg",
+   "caption": "The devil is constantly speaking death. Speak life over yourself. Save this for the next hard day. #renewyourmind #speaklife",
+   "status": "scheduled"
+  },
+  {
+   "id": "part10",
+   "at": "2026-12-16T19:00:00-06:00",
+   "file": "v/RYM_Part10_edit.mp4",
+   "cover": "covers/part10.jpg",
+   "caption": "God already accounted for your doubt. It doesn't cancel your calling, so stop doubting yourself. Type AMEN if this is you. More of the series is coming, follow so you don't miss it. #renewyourmind #faithoverdoubt",
+   "status": "scheduled"
+  },
+  {
+   "id": "part10-trialA",
+   "at": "2026-12-17T09:00:00-06:00",
+   "file": "v/RYM_Part10_trialA.mp4",
+   "cover": "covers/part10.jpg",
+   "caption": "God already accounted for your doubt. It doesn't cancel your calling, so stop doubting yourself. Type AMEN if this is you. More of the series is coming, follow so you don't miss it. #renewyourmind #faithoverdoubt",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part10-trialB",
+   "at": "2026-12-17T15:00:00-06:00",
+   "file": "v/RYM_Part10_trialB.mp4",
+   "cover": "covers/part10.jpg",
+   "caption": "God already accounted for your doubt. It doesn't cancel your calling, so stop doubting yourself. Type AMEN if this is you. More of the series is coming, follow so you don't miss it. #renewyourmind #faithoverdoubt",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part11",
+   "at": "2026-12-17T19:00:00-06:00",
+   "file": "v/RYM_Part11_edit.mp4",
+   "cover": "covers/part11.jpg",
+   "caption": "It may not seem like it right now, but you are chosen. God wants you, and you're loved. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #chosen",
+   "status": "scheduled"
+  },
+  {
+   "id": "part11-trialA",
+   "at": "2026-12-18T09:00:00-06:00",
+   "file": "v/RYM_Part11_trialA.mp4",
+   "cover": "covers/part11.jpg",
+   "caption": "It may not seem like it right now, but you are chosen. God wants you, and you're loved. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #chosen",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part11-trialB",
+   "at": "2026-12-18T15:00:00-06:00",
+   "file": "v/RYM_Part11_trialB.mp4",
+   "cover": "covers/part11.jpg",
+   "caption": "It may not seem like it right now, but you are chosen. God wants you, and you're loved. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #chosen",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part13",
+   "at": "2026-12-18T19:00:00-06:00",
+   "file": "v/RYM_Part13_edit.mp4",
+   "cover": "covers/part13.jpg",
+   "caption": "Don't wait for the perfect scenario to do what God is calling you to do. Don't pack a bag, just go. Save this for the next hard day. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #faithoverfear",
+   "status": "scheduled"
+  },
+  {
+   "id": "part13-trialA",
+   "at": "2026-12-19T09:30:00-06:00",
+   "file": "v/RYM_Part13_trialA.mp4",
+   "cover": "covers/part13.jpg",
+   "caption": "Don't wait for the perfect scenario to do what God is calling you to do. Don't pack a bag, just go. Save this for the next hard day. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #faithoverfear",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part13-trialB",
+   "at": "2026-12-19T15:30:00-06:00",
+   "file": "v/RYM_Part13_trialB.mp4",
+   "cover": "covers/part13.jpg",
+   "caption": "Don't wait for the perfect scenario to do what God is calling you to do. Don't pack a bag, just go. Save this for the next hard day. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #faithoverfear",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part15",
+   "at": "2026-12-19T19:00:00-06:00",
+   "file": "v/RYM_Part15_edit.mp4",
+   "cover": "covers/part15.jpg",
+   "caption": "Don't blame yourself for the time sickness took. Give it over to the true physician, Jesus, and let Him lead you through recovery. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #healing",
+   "status": "scheduled"
+  },
+  {
+   "id": "part15-trialA",
+   "at": "2026-12-20T09:30:00-06:00",
+   "file": "v/RYM_Part15_trialA.mp4",
+   "cover": "covers/part15.jpg",
+   "caption": "Don't blame yourself for the time sickness took. Give it over to the true physician, Jesus, and let Him lead you through recovery. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #healing",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part15-trialB",
+   "at": "2026-12-20T15:30:00-06:00",
+   "file": "v/RYM_Part15_trialB.mp4",
+   "cover": "covers/part15.jpg",
+   "caption": "Don't blame yourself for the time sickness took. Give it over to the true physician, Jesus, and let Him lead you through recovery. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #healing",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  }
+ ]
 }
