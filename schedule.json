@@ -603,6 +603,32 @@
    "cover": "covers/16-clip2.jpg",
    "caption": "The character you show in the low places is what God wants to grow. Send this to someone who needs it. #renewyourmind #leadership",
    "status": "scheduled"
+  },
+  {
+   "id": "part14",
+   "at": "2026-12-19T12:00:00-06:00",
+   "file": "v/RYM_Part14_edit.mp4",
+   "cover": "covers/part14.jpg",
+   "caption": "The destruction in your life was on purpose. God is removing what was never part of who you are, so get adjusted. Save this for the next hard day. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #identityinchrist",
+   "status": "scheduled"
+  },
+  {
+   "id": "part14-trialA",
+   "at": "2026-12-20T09:00:00-06:00",
+   "file": "v/RYM_Part14_trialA.mp4",
+   "cover": "covers/part14.jpg",
+   "caption": "The destruction in your life was on purpose. God is removing what was never part of who you are, so get adjusted. Save this for the next hard day. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #identityinchrist",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part14-trialB",
+   "at": "2026-12-20T15:00:00-06:00",
+   "file": "v/RYM_Part14_trialB.mp4",
+   "cover": "covers/part14.jpg",
+   "caption": "The destruction in your life was on purpose. God is removing what was never part of who you are, so get adjusted. Save this for the next hard day. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #identityinchrist",
+   "status": "scheduled",
+   "trial": "MANUAL"
   }
  ]
 }
