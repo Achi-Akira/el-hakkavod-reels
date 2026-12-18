@@ -474,8 +474,9 @@
    "file": "v/RYM_Part11_trialA.mp4",
    "cover": "covers/part11.jpg",
    "caption": "It may not seem like it right now, but you are chosen. God wants you, and you're loved. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. #renewyourmind #chosen",
-   "status": "scheduled",
-   "trial": "MANUAL"
+   "status": "posted",
+   "trial": "MANUAL",
+   "media_id": "18114945425221370"
   },
   {
    "id": "part11-trialB",
