@@ -764,6 +764,32 @@
    "status": "scheduled",
    "trial": "MANUAL",
    "note": "other take of Part 18, user OK'd as trial reel 12/18"
+  },
+  {
+   "id": "part19",
+   "at": "2026-12-22T12:00:00-06:00",
+   "file": "v/RYM_Part19_edit.mp4",
+   "cover": "covers/part19.jpg",
+   "caption": "You don't have to make it complicated. Grab your Bible and a notebook, write down what He tells you, and just sit in His presence. Save this for your quiet time. Part 20 tonight, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #presenceofgod",
+   "status": "scheduled"
+  },
+  {
+   "id": "part19-trialA",
+   "at": "2026-12-23T09:00:00-06:00",
+   "file": "v/RYM_Part19_trialA.mp4",
+   "cover": "covers/part19.jpg",
+   "caption": "You don't have to make it complicated. Grab your Bible and a notebook, write down what He tells you, and just sit in His presence. Save this for your quiet time. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #presenceofgod",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part19-trialB",
+   "at": "2026-12-23T15:00:00-06:00",
+   "file": "v/RYM_Part19_trialB.mp4",
+   "cover": "covers/part19.jpg",
+   "caption": "You don't have to make it complicated. Grab your Bible and a notebook, write down what He tells you, and just sit in His presence. Save this for your quiet time. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #presenceofgod",
+   "status": "scheduled",
+   "trial": "MANUAL"
   }
  ]
 }
