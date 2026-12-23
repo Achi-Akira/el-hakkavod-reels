@@ -822,7 +822,7 @@
    "at": "2026-12-23T12:00:00-06:00",
    "file": "v/RYM_Part21_edit.mp4",
    "cover": "covers/part21.jpg",
-   "caption": "No weapon formed against you will prosper. Not the bills, not the worry, not what comes against your kids. Know who your allegiance is to, and believe it. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #isaiah54",
+   "caption": "No weapon formed against you will prosper. Not the bills, not the worry, not what comes against your kids. Know who your allegiance is to, and believe it. Send this to someone who needs it. Part 22 tonight, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #isaiah54",
    "status": "scheduled"
   },
   {
@@ -840,6 +840,32 @@
    "file": "v/RYM_Part21_trialA.mp4",
    "cover": "covers/part21.jpg",
    "caption": "No weapon formed against you will prosper. Not the bills, not the worry, not what comes against your kids. Know who your allegiance is to, and believe it. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #isaiah54",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part22",
+   "at": "2026-12-23T19:00:00-06:00",
+   "file": "v/RYM_Part22_edit.mp4",
+   "cover": "covers/part22.jpg",
+   "caption": "Clean your heart and go on a fast before April 1st. It shows you where you're off spiritually, helps you realign, and helps you hear God a lot better. Save this as your reminder. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #fasting",
+   "status": "scheduled"
+  },
+  {
+   "id": "part22-trialA",
+   "at": "2026-12-24T09:30:00-06:00",
+   "file": "v/RYM_Part22_trialA.mp4",
+   "cover": "covers/part22.jpg",
+   "caption": "Clean your heart and go on a fast before April 1st. It shows you where you're off spiritually, helps you realign, and helps you hear God a lot better. Save this as your reminder. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #fasting",
+   "status": "scheduled",
+   "trial": "MANUAL"
+  },
+  {
+   "id": "part22-trialB",
+   "at": "2026-12-24T15:30:00-06:00",
+   "file": "v/RYM_Part22_trialB.mp4",
+   "cover": "covers/part22.jpg",
+   "caption": "Clean your heart and go on a fast before April 1st. It shows you where you're off spiritually, helps you realign, and helps you hear God a lot better. Save this as your reminder. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #fasting",
    "status": "scheduled",
    "trial": "MANUAL"
   }
