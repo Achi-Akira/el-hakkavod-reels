@@ -894,6 +894,36 @@
    "caption": "Whatever your gift is, doctor, lawyer, or delivering water, bring it to Christ so He can use it to advance the kingdom. Send this to someone who needs it. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #useyourgift",
    "status": "scheduled",
    "trial": "MANUAL"
+  },
+  {
+   "id": "part24",
+   "at": "2026-12-24T23:30-06:00",
+   "file": "v/RYM_Part24_edit.mp4",
+   "cover": "covers/part24.jpg",
+   "caption": "Once you've renewed your mind and accepted Christ, expect it: miracles, doors opening, people being set free. Don't freak out. Stay focused on the mission. Type AMEN if you believe it. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #signsandwonders",
+   "status": "scheduled"
+  },
+  {
+   "id": "part24-trialA",
+   "at": "2026-12-25T09:00-06:00",
+   "file": "v/RYM_Part24_trialA.mp4",
+   "cover": "covers/part24.jpg",
+   "caption": "Once you've renewed your mind and accepted Christ, expect it: miracles, doors opening, people being set free. Don't freak out. Stay focused on the mission. Type AMEN if you believe it. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #signsandwonders",
+   "status": "scheduled",
+   "trial": {
+    "graduation_strategy": "MANUAL"
+   }
+  },
+  {
+   "id": "part24-trialB",
+   "at": "2026-12-25T15:00-06:00",
+   "file": "v/RYM_Part24_trialB.mp4",
+   "cover": "covers/part24.jpg",
+   "caption": "Once you've renewed your mind and accepted Christ, expect it: miracles, doors opening, people being set free. Don't freak out. Stay focused on the mission. Type AMEN if you believe it. More of the series is coming, follow so you don't miss it. My book It Is Written is a free PDF, link in bio. It's not for profit. #renewyourmind #signsandwonders",
+   "status": "scheduled",
+   "trial": {
+    "graduation_strategy": "MANUAL"
+   }
   }
  ]
 }
