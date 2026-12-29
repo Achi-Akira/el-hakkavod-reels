@@ -1,0 +1,23 @@
+{
+  "note": "Book promo stories, two a day. slot = 2*(days since start) + (0 noon run, 1 evening run); file = order[slot % len(order)].",
+  "start": "2026-12-29",
+  "timezone": "America/Chicago",
+  "order": [
+    "01_look_above_my_head.mp4",
+    "02_30_or_60_days.mp4",
+    "03_drop_the_baggage.mp4",
+    "04_how_many_times.mp4",
+    "05_revival_is_waiting.mp4",
+    "06_write_it_down.mp4",
+    "07_it_hurt_for_a_reason.mp4",
+    "08_most_people_wont_notice.mp4",
+    "09_prison_has_a_purpose.mp4",
+    "10_which_one_are_you.mp4",
+    "11_pray_for_restoration.mp4",
+    "12_break_the_block.mp4",
+    "13_49_pieces_of_life.mp4",
+    "14_finished_the_series.mp4",
+    "15_bible_and_notebook.mp4",
+    "16_start_today.mp4"
+  ]
+}
